@@ -1,0 +1,10 @@
+Inspect and modify permissions 
+
+mkdir -p ~/os-lab/s2 
+cd ~/os-lab/s2 
+printf "Permission demo\n" > access.txt 
+ls -l access.txt 
+chmod u=rw,g=r,o= access.txt 
+ls -l access.txt 
+chmod 640 access.txt 
+ls -l access.tx 
